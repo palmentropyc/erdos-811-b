@@ -1,0 +1,17 @@
+1. parameters
+  control rejected as expected: m = 2^12
+2. identity
+3. colour budget
+   up to 330 long ears with 2^16 colours
+  control rejected as expected: two spare colours in case (i)
+4. Lemmas B and C on small colourings
+  control rejected as expected: one recoloured edge
+  control rejected as expected: Lemma B without the term 1/D
+  Lemma B      2085 checks
+  Lemma C      144 checks
+  balance      79979 checks
+  budget       35158 checks
+  first note   237 checks
+  identity     820 checks
+  parameters   2135 checks
+ALL EXACT CHECKS PASSED (2 s)
